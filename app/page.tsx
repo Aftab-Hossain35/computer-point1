@@ -76,12 +76,12 @@ const achievements = [
     icon: Calendar,
   },
   {
-    number: "10,000+",
+    number: "15,000+",
     label: "Works done",
     icon: Award,
   },
   {
-    number: "650+",
+    number: "700+",
     label: "Students",
     icon: Users,
   },
