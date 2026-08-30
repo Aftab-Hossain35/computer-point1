@@ -6,7 +6,7 @@ import { Calendar, Award, Users, TrendingUp } from "lucide-react"
 
 const achievements = [
   {
-    number: "7",
+    number: "8",
     label: "Years of services",
     banglaLabel: "বছরের সেবা",
     icon: Calendar,
@@ -14,7 +14,7 @@ const achievements = [
     bgColor: "bg-blue-50",
   },
   {
-    number: "10,000+",
+    number: "15,000+",
     label: "Works done",
     banglaLabel: "সম্পন্ন কাজ",
     icon: Award,
@@ -22,7 +22,7 @@ const achievements = [
     bgColor: "bg-green-50",
   },
   {
-    number: "650+",
+    number: "700+",
     label: "Students",
     banglaLabel: "শিক্ষার্থী",
     icon: Users,
