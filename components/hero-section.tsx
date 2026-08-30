@@ -126,15 +126,15 @@ export default function HeroSection() {
             className="grid grid-cols-3 gap-8 mt-16 max-w-2xl mx-auto"
           >
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-accent-400 mb-2">7+</div>
+              <div className="text-3xl md:text-4xl font-bold text-accent-400 mb-2">8+</div>
               <div className="text-sm text-gray-300">বছরের সেবা</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-secondary-400 mb-2">10K+</div>
+              <div className="text-3xl md:text-4xl font-bold text-secondary-400 mb-2">15K+</div>
               <div className="text-sm text-gray-300">সম্পন্ন কাজ</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-primary-400 mb-2">650+</div>
+              <div className="text-3xl md:text-4xl font-bold text-primary-400 mb-2">700+</div>
               <div className="text-sm text-gray-300">শিক্ষার্থী</div>
             </div>
           </motion.div>
